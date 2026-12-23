@@ -2,6 +2,19 @@
 
 Cosa cambia per te a ogni versione. Le versioni si scaricano dalla pagina [Releases](https://github.com/GencoMattia/focus-quest-releases/releases).
 
+## 0.8.0 · 23 dicembre 2026
+
+- **Focus Quest funziona senza account e senza internet.** Niente più registrazione: apri l'app e cominci. I tuoi dati stanno solo sul tuo dispositivo.
+- **Se usavi già l'app, ritrovi tutto.** Aggiorna senza disinstallare: i dati presenti sul telefono restano al loro posto.
+- **Puoi salvare una copia e portarla su un altro dispositivo.** Da Impostazioni, «Salva una copia» crea un file con attività, rituali, quest, log emotivi e foto. Sul nuovo dispositivo scegli «Ripristina da un file». Il file non ha password: tienilo in un posto solo tuo.
+- **I promemoria arrivano sempre**, anche senza connessione. Lo stesso vale per le sessioni di oggi delle quest.
+- I dispositivi non si sincronizzano più tra loro.
+- **Il timer ti avvisa** quando finisce il tempo previsto, con una vibrazione o, se l'app è in secondo piano, con una notifica. Per averla puntuale su Android, attiva «Avviso del timer puntuale» in Impostazioni.
+- **Promemoria anche per rituali e quest**, pure nei giorni in cui non hai ancora aperto l'app. Toccandoli si apre la cosa giusta.
+- **I tuoi check-in si possono rileggere.** Note, tag e foto ora compaiono nella Cronaca, giorno per giorno.
+- **Tornare dopo qualche giorno non fa più trovare una pila di sessioni arretrate.** Di ogni quest ne resta una sola.
+- La serie non si spezza più al cambio dell'ora, e in Attività trovi prima quello che resta da fare.
+
 ## 0.7.1 · 25 novembre 2026
 
 - **Il sigillo nell'icona è più grande.** Nella lista delle app occupava meno di metà cerchio: ora si vede bene, come le icone accanto.
